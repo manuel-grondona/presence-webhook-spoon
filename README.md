@@ -8,7 +8,7 @@ PresenceWebhook notifies external services (Slack, Discord, home automation, etc
 - Triggering home automation when you sit down to work
 - Logging your work patterns
 
-## Quickstart (non-technical)
+## Quickstart
 1) Install Hammerspoon: https://www.hammerspoon.org
 2) Download the latest `PresenceWebhook.spoon` zip from Releases: https://github.com/manuel-grondona/presence-webhook-spoon/releases/latest
 3) Double-click the zip to unzip it.
